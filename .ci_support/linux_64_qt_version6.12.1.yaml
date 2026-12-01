@@ -36,6 +36,8 @@ lcms2:
 - '2'
 libevent:
 - 2.1.13
+libgbm:
+- '1.1'
 libpng:
 - '1.6'
 libtiff:
