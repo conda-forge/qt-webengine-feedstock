@@ -33,7 +33,7 @@ source:
     - patches/0033-chromium-sandbox.patch
 
 build:
-  number: 2
+  number: 3
   skip:
     # cannot cross-compile
     - osx and x86_64
