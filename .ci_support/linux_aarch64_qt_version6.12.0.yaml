@@ -1,0 +1,73 @@
+DOCKER_PLATFORM:
+- linux/aarch64
+alsa_lib:
+- '1.2'
+c_compiler:
+- gcc
+c_compiler_version:
+- '15'
+c_stdlib:
+- sysroot
+c_stdlib_version:
+- '2.17'
+channel_sources:
+- conda-forge
+channel_targets:
+- conda-forge main
+cxx_compiler:
+- gxx
+cxx_compiler_version:
+- '15'
+dbus:
+- '1'
+docker_image:
+- quay.io/condaforge/linux-anvil-aarch64:alma10
+expat:
+- '2'
+fontconfig:
+- '2'
+freetype:
+- '2'
+github_actions_labels:
+- blacksmith-16vcpu-ubuntu-2404-arm
+glib:
+- '2'
+lcms2:
+- '2'
+libevent:
+- 2.1.13
+libpng:
+- '1.6'
+libtiff:
+- '4.7'
+libudev:
+- '257'
+libvpx:
+- '1.17'
+libxcb:
+- '1'
+libxml2_devel:
+- '2.15'
+nspr:
+- '4'
+nss:
+- '3'
+openjpeg:
+- '2'
+perl:
+- 5.32.1
+qt_version:
+- 6.12.0
+re2:
+- 2025.11.05
+snappy:
+- '1.3'
+spirv_tools:
+- '2026'
+target_platform:
+- linux-aarch64
+zip_keys:
+- - c_compiler_version
+  - cxx_compiler_version
+zlib:
+- '1'
