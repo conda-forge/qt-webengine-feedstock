@@ -8,3 +8,7 @@ github_actions_labels:
 - blacksmith-16vcpu-ubuntu-2404-arm  # [linux and aarch64]
 - blacksmith-6vcpu-macos-latest  # [osx]
 - namespace-profile-16cpu-on-win-64  # [win]
+
+qt_version:
+  - '6.12.0'
+  - '6.12.1'
