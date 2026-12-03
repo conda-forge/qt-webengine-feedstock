@@ -49,7 +49,7 @@ requirements:
       then:
         - bison
         - gperf
-        - pkg-config
+        - pkgconf
       else:
         - winflexbison
         - m2-gperf
@@ -130,7 +130,7 @@ tests:
         - if: unix
           then:
             - make
-            - pkg-config
+            - pkgconf
     files:
       recipe:
         - test/main-qtwebengine.cpp
