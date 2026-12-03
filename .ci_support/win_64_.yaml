@@ -28,8 +28,6 @@ openjpeg:
 - '2'
 perl:
 - 5.32.1
-qt_version:
-- 6.12.0
 re2:
 - 2025.11.05
 snappy:
