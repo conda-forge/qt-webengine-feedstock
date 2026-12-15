@@ -1,5 +1,5 @@
 context:
-  version: "6.140.0"
+  version: "6.140.1"
   maj_min: ${{ (version | split('.'))[:2] | join('.') }}
   qt_version: "6.12.1"
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://download.qt.io/official_releases/qtwebengine/${{ maj_min }}/${{ version }}/src/qtwebengine-everywhere-src-${{ version }}.tar.xz
-  md5: 297be1af46debde1703d9c8151516d68
+  md5: eed8a88df2d4054f6aa9c395e6e41859
   patches:
     - patches/0001-chromium-add-conda-CDT-include-paths-to-include_dirs.patch
     - patches/0002-add-system-lib-options-to-cmake-files.patch
@@ -34,7 +34,7 @@ source:
     - patches/0033-chromium-sandbox.patch
 
 build:
-  number: 4
+  number: 0
   skip:
     # cannot cross-compile
     - osx and x86_64
